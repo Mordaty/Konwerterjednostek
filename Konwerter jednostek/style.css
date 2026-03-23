@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body{
+    font-family: Inter, sans-serif;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4F7F6;
+    color: #1E293B;
+    display: flex;
+    flex-direction: column;
+}
+#przelicz{
+    background-color: #2564eba9;
+}
+#reset{
+    background-color: #DC2626;
+}
+.przyciski{
+    border: none;
+    border-radius: 8px;
+    height: 40px;
+    width: 80px;
+    font-size: large;
+    font-weight: bold;
+    box-shadow: 1px 1px 3px black;
+    margin-top: 20px;
+}
+.przyciski:hover{
+    cursor: pointer;
+}
+#kalkulator{
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+    padding: 30px;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 2px 2px 12px black;
+    margin: 20px;
+}
+option{
+    background-color: #a6bae5;
+}
+select{
+    background-color: #a6bae5;
+    border-radius: 4px;
+    height: 34px;
+    font-size: 22px;
+    border: none;
+    margin: 10px;
+}
+input{
+    background-color: #a6bae5;
+    border: none;
+    border-radius: 4px;
+    height: 34px;
+    font-size: 22px;
+    margin: 10px;
+}
+#sekcjazprzyciskami{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 25px;
+}
+header{
+    font-size: 32px;
+    text-shadow: 1px 1px 3px black;
+
+}
+#dol{
+    font-size: 28px;
+    margin: 20px;
+}
+@media(max-width: 768px){
+    #kalkulator{
+        padding: 24px;
+        font-size: 20px;
+    }
+    header h1{
+        font-size: 24px;
+    }
+    #dol{
+        font-size: 20px;
+    }
+    select,input{
+        font-size: 18px;
+    }
+    .przyciski{
+        font-size: 14px;
+    }
+}
+@media(max-width: 480px){
+    #kalkulator{
+        padding: 20px;
+        font-size: 18px;
+    }
+    header h1{
+        font-size: 22px;
+    }
+    #dol{
+        font-size: 18px;
+    }
+    select,input{
+        font-size: 16px;
+    }
+    .przyciski{
+        font-size: 12px;
+    }
+}
+@media(max-width: 360px){
+    #kalkulator{
+        padding: 10px;
+        font-size: 14px;
+    }
+    header h1{
+        font-size: 18px;
+    }
+    #dol{
+        font-size: 14px;
+    }
+    select,input{
+        font-size: 10px;
+    }
+    .przyciski{
+        font-size: 12px;
+    }
+}

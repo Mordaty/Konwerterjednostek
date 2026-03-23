@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konwerter jednostek</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="calculator.png">
+</head>
+<body>
+    <header>
+        <h1>Konwerter jednostek</h1>
+    </header>
+    <section id="kalkulator">
+        <label for="kategorie">Co chcesz konwertować?</label>
+        <select id="kategorie">
+            <option value="dlugosc">Długość</option>
+            <option value="masa">Masa</option>
+            <option value="temperatura">Temperatura</option>
+            <option value="cisnienie">Ciśnienie</option>
+            <option value="predkosc">Prędkość</option>
+            <option value="objetosc">Objętość</option>
+            <option value="powierzchnia">Powierzchnia</option>
+        </select>
+        <input type="number" id="podane" placeholder="Podaj wartość">
+        <label for="konwertuj_z">Konwertuj z:</label>
+        <select id="konwertuj_z"></select>
+        <label for="konwertuj_na">Konwertuj na:</label>
+        <select id="konwertuj_na"></select>
+    <section id="sekcjazprzyciskami">    
+        <button id="przelicz" class="przyciski">Przelicz</button>
+        <button id="reset" class="przyciski">Resetuj</button>
+    </section>
+    </section>
+    <section id="dol"></section>
+    <script src="script.js"></script>
+</body>
+</html>
